@@ -1,0 +1,4 @@
+wwwroot\app.js
+wwwroot\data.js
+wwwroot\index.html
+wwwroot\style.css
